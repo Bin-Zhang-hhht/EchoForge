@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://media.transistor.fm/43f6c305/4a0bf228.mp3",
+  "description": "The tech industry is actively working out the best way to organize around agents to speed up software development. It’s a challenging problem because agentic coding produces code far faster than classical SDLC practices were built to handle, and that mismatch creates friction at nearly every stage. The concept of a software factory has recently emerged as a way to frame the problem, treating software delivery like a production line where agents do the work and engineers design, supervise, and improve the line. Uber recently published a viral blog presenting their approach to running an enterprise-scale software factory. Their approach is to build a set of foundational, model- and harness-agnostic building blocks so agents can safely take work from spec to PR at scale while every step stays observable and cost-controlled. Uday Kiran Medesetty is a VP and Distinguished Engineer at Uber, and he’s also the author of the software factory blog. In this episode, Uday joins Matt Merrill to tal",
+  "duration_seconds": 4423,
+  "guid": "https://softwareengineeringdaily.com/?post_type=podcast&p=10133",
+  "item_id": "software-engineering-daily-eaed46791e48",
+  "published_at": "2026-12-01T10:00:00Z",
+  "reason": null,
+  "source_id": "software-engineering-daily",
+  "source_name": "Software Engineering Daily",
+  "status": "pending",
+  "title": "Uber’s Approach to Running a Software Factory",
+  "transcript_url": null,
+  "url": "https://softwareengineeringdaily.com/podcasts/ubers-approach-to-running-a-software-factory/"
+}

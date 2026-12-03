@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://traffic.libsyn.com/secure/seradio/749-sachin-singh-ntp.mp3?dest-id=23379",
+  "description": "Sachin Singh, former software engineering lead for time synchronizsation at AWS, discusses the Network Time Protocol (NTP) -- a key protocol for communicating time between devices over the internet. Host Jason Davey speaks with him about the background of computer timekeeping, how NTP allows us to synchronize with highly accurate atomic clocks, why this is important, and Sachin's experience operating an NTP service at scale. Along the way, they discuss various practical considerations how developers can deal with time in their own applications.",
+  "duration_seconds": 2907,
+  "guid": "c85a0dd1-a345-4156-b5e4-eb9261105b15",
+  "item_id": "software-engineering-radio-31765dd980f6",
+  "published_at": "2026-12-02T23:19:00Z",
+  "reason": null,
+  "source_id": "software-engineering-radio",
+  "source_name": "Software Engineering Radio",
+  "status": "pending",
+  "title": "SE Radio 749: Sachin Singh on the Network Time Protocol",
+  "transcript_url": null,
+  "url": "https://se-radio.net/2026/12/se-radio-749-sachin-singh-on-the-network-time-protocol"
+}
