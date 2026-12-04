@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://media.transistor.fm/37e4175e/89567185.mp3",
+  "description": "Although mobile apps are designed to run on specific devices, they almost inevitably end up running in environments their developers cannot control. Unlike code on a server, a published app can run on a rooted device or an emulator where an attacker is free to inspect it, tamper with it, and hook into it. That risk has only grown as AI lowers the skill and cost of attacks. Guardsquare is a mobile application security company built for exactly that problem. Its tools harden an app from the inside so it can defend itself in environments the developer doesn’t control, resisting reverse engineering, detecting tampering, and verifying that requests come from a genuine, untampered version of the app. Arthur Bernier Jr. works in Developer Relations at Guardsquare. In this episode, he joins Gregor Vand to talk about the state of mobile app security, and walks through common attacks like identity-verification spoofing, NFC relay, and bot-driven API abuse. He also discusses how Guardsquare’s sta",
+  "duration_seconds": 2318,
+  "guid": "https://softwareengineeringdaily.com/?post_type=podcast&p=10134",
+  "item_id": "software-engineering-daily-b38f4b7a532a",
+  "published_at": "2026-12-03T10:00:00Z",
+  "reason": null,
+  "source_id": "software-engineering-daily",
+  "source_name": "Software Engineering Daily",
+  "status": "pending",
+  "title": "Mobile App Security in the Age of AI Attacks",
+  "transcript_url": null,
+  "url": "https://softwareengineeringdaily.com/podcasts/mobile-app-security-in-the-age-of-ai-attacks/"
+}

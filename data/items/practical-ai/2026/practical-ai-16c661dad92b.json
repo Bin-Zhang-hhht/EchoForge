@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/1d32ae52/4ddda63f.mp3",
+  "description": "When Chris Benson wants to know what’s moving in his driveway, he can ask the house. It can tell him when deer are crossing the yard, recognize family members as they move from room to room, and turn down the heat when he asks. Frigate supplies the camera footage, Home Assistant connects the devices, and Chris gave the local AI a personality of its own. Nemotron is the house. How does a model with a 249 GB full-size release fit on his 128 GB DGX Spark? Chris walks through the math behind the 75.1 GB quantized version of NVIDIA’s Nemotron 3.5 Super VL. You’ll learn what you trade in precision when you store model weights in fewer bits, and how to tell what will fit in your own GPU’s memory before you hit download. On his everyday laptop, a smaller model sifts through two years of research for the books he's writing: The Art of Swarming and Humans in a Post-Human World. It can bring up an old note just as Chris starts following a related idea. He writes the books himself and turns to fro",
+  "duration_seconds": 3291,
+  "guid": "4906a240-eb50-46b0-8447-22256b7ae334",
+  "item_id": "practical-ai-16c661dad92b",
+  "published_at": "2026-12-03T10:00:00Z",
+  "reason": null,
+  "source_id": "practical-ai",
+  "source_name": "Practical AI",
+  "status": "pending",
+  "title": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
+  "transcript_url": "https://share.transistor.fm/s/1d32ae52/transcription",
+  "url": "https://share.transistor.fm/s/1d32ae52"
+}

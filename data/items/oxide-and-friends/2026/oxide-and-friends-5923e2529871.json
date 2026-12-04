@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://media.transistor.fm/99a1e968/ed131121.mp3",
+  "description": "Alan Kay's famous quip that \"people who are serious about software should make their own hardware\" embodies our disposition toward system design at Oxide -- and now that disposition has led us to develop our own FPGA-based NIC. Oxide engineers Ryan and Katie joined Bryan and Adam to talk about why (and how!) we are building our own NIC -- and the challenges we hit en route to that first glorious ping. In addition to Bryan Cantrill and Adam Leventhal, we were joined by Oxide engineers, Ryan Goodfellow and Katie Lim. Previously, on Oxide and Friends: OxF s02e02 - Flying Blind with Peter Robison OxF s05e07 - Transparency in Hardware/Software Interfaces Some of the topics we hit on, in the order that we hit them: With Major Math Proof, Brute Computers Show Flash of Reasoning Power Did Homer Simpson Actually Solve Fermat's Last Theorem? @9:25 Time-Life's \"The Vietnam Experience\" ad The four NICs of the apocalypse: Mellanox, Broadcom, Chelsio, and Intel RFD 68: Partnership as Shared Values C",
+  "duration_seconds": 6042,
+  "guid": "62b1ce29-bcc1-4622-9a86-ce1839f7a918",
+  "item_id": "oxide-and-friends-5923e2529871",
+  "published_at": "2026-12-03T15:00:00Z",
+  "reason": null,
+  "source_id": "oxide-and-friends",
+  "source_name": "Oxide and Friends",
+  "status": "pending",
+  "title": "People Who Are Really Serious About Packets Should Make Their Own NICs",
+  "transcript_url": "https://share.transistor.fm/s/99a1e968/transcription",
+  "url": "https://share.transistor.fm/s/99a1e968"
+}
