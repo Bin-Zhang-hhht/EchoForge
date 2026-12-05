@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/694/the-changelog-694.mp3",
+  "description": "John Nunemaker's wife asked for a better sign-up tool at a cat cafe. He typed what she needed into his phone, and by the time they got home, it worked. My friend John is back. He runs almost everything through Codex now, even being on call from his phone. We get into why AI multiplies the taste you already have, why I think context is the new UI, and why secrets should work like leases. John tells me about a review loop that ran for six hours and wrote two thousand extra lines of code, and why clear is kind, to agents and people alike.",
+  "duration_seconds": 8379,
+  "guid": "changelog.com/1/2841",
+  "item_id": "changelog-ed478848a104",
+  "published_at": "2026-12-03T20:00:00Z",
+  "reason": null,
+  "source_id": "changelog",
+  "source_name": "The Changelog",
+  "status": "pending",
+  "title": "My wife made me build this (Interview)",
+  "transcript_url": null,
+  "url": "https://changelog.com/podcast/694"
+}

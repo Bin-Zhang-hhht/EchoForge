@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/571/hello-python-3.15-now-we-can-use-3.11.mp3?v=2",
+  "description": "When a new Python ships, which what’s new doc do you read? For library maintainers, it’s two. Python 3.15 just landed. That pushed 3.10 out of support. So 3.11 is finally the floor. Simon Willison is back to cover both. He co-created Django and built Datasette and LLM. His rule is simple. If the core team supports a Python version, so do his libraries. We catch up on Datasette first. Then both releases. From 3.15, lazy imports and the new sampling profiler. From 3.11, tomllib and task groups. And 3.11 runs 10 to 60 percent faster than 3.10.",
+  "duration_seconds": 3795,
+  "guid": "95a3bf45-f17f-4eef-a5aa-d729d4b246fc",
+  "item_id": "talk-python-574d5c651220",
+  "published_at": "2026-12-04T18:07:49Z",
+  "reason": null,
+  "source_id": "talk-python",
+  "source_name": "Talk Python To Me",
+  "status": "pending",
+  "title": "#571: Hello Python 3.15, now we can use 3.11",
+  "transcript_url": "https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11.vtt",
+  "url": "https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11"
+}
