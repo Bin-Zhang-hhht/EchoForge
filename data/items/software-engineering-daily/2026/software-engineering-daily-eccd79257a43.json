@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://media.transistor.fm/2bf28568/160ae0a4.mp3",
+  "description": "Getting software to communicate across a network is a persistent frustration of building applications. Even a simple app is often hard to make reachable, requiring you to deal with IP addresses, DNS, certificates, and servers that must stay online indefinitely. Anyone who has built a web app knows the feeling of getting it working on localhost, then facing the real work of assigning a public address, keeping a server running, and wiring together the infrastructure that lets anyone else connect. As AI tools let more people build more software faster, the gap between building something and connecting it has only grown more glaring. Iroh is an open source networking library that aims to close that gap by letting applications dial public keys instead of IP addresses. Each endpoint declares its own cryptographic identity, and Iroh handles the messy realities underneath. It’s built on QUIC and written in Rust, and it’s designed to run on both low and high performance hardware. The networking",
+  "duration_seconds": 3198,
+  "guid": "https://softwareengineeringdaily.com/?post_type=podcast&p=10138",
+  "item_id": "software-engineering-daily-eccd79257a43",
+  "published_at": "2026-12-08T10:00:00Z",
+  "reason": null,
+  "source_id": "software-engineering-daily",
+  "source_name": "Software Engineering Daily",
+  "status": "pending",
+  "title": "Iroh and Rethinking the Networking Stack",
+  "transcript_url": null,
+  "url": "https://softwareengineeringdaily.com/podcasts/iroh-and-rethinking-the-networking-stack/"
+}
