@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://media.transistor.fm/8eaf8f30/86410b21.mp3",
+  "description": "SED News is a monthly podcast from Software Engineering Daily where hosts Gregor Vand and Sean Falconer break down the biggest stories shaping software engineering, Silicon Valley, and the broader tech industry. In this episode, Gregor and Sean discuss Jensen Huang’s brief resignation and rapid reinstatement as CEO of NVIDIA, and what it says about succession planning and governance at one of tech’s most important companies. They also cover Anthropic’s IPO and its early pop and slide below the offer price, a major Microsoft outage where responders traded more than 11,000 messages while diagnostic data sat scattered across fragmented internal systems, and a run of big acquisitions. The main topic examines Git at agent scale. As AI agents commit code around the clock, the tools built for human-speed development are starting to buckle. Gregor and Sean compare Anthropic’s decision to replace Git entirely with an internal system called Scion against OpenAI’s approach of keeping the Git prot",
+  "duration_seconds": 3203,
+  "guid": "https://softwareengineeringdaily.com/?post_type=podcast&p=10181",
+  "item_id": "software-engineering-daily-af54955495f4",
+  "published_at": "2026-12-10T10:00:00Z",
+  "reason": null,
+  "source_id": "software-engineering-daily",
+  "source_name": "Software Engineering Daily",
+  "status": "pending",
+  "title": "SED News: NVIDIA’s CEO Reversal, Anthropic’s IPO, and Git at Agent Scale",
+  "transcript_url": null,
+  "url": "https://softwareengineeringdaily.com/podcasts/sed-news-nvidias-ceo-reversal-anthropics-ipo-and-git-at-agent-scale/"
+}
