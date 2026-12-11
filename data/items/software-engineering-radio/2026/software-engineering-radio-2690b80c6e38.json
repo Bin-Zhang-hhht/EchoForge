@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://traffic.libsyn.com/secure/seradio/750-jose-valim-elixir-type-system.mp3?dest-id=23379",
+  "description": "José Valim, creator of the Elixir programming language, Chief Adoption Officer at Dashbit, and author of three programming books, speaks with SE Radio host Gavin Henry about Elixir 1.20. They examine the changes in Elixir since 2023, including faster compilation times, module definitions, built-in JSON support, syntax and standard library updates. José describes what Elixir v1.20 brings, the Gradual Type System, and how to benefit from Types in your existing codebase right now.",
+  "duration_seconds": 3704,
+  "guid": "951c374f-fd51-4b3d-a455-9df1ad7f456e",
+  "item_id": "software-engineering-radio-2690b80c6e38",
+  "published_at": "2026-12-11T00:19:00Z",
+  "reason": null,
+  "source_id": "software-engineering-radio",
+  "source_name": "Software Engineering Radio",
+  "status": "pending",
+  "title": "SE Radio 750: José Valim on the Elixir Type System",
+  "transcript_url": null,
+  "url": "https://se-radio.net/2026/12/se-radio-750-jose-valim-on-the-elixir-type-system/"
+}

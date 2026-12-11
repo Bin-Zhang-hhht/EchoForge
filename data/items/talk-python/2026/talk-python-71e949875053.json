@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/572/stario-real-time-hypermedia-apps-in-python.mp3?v=2",
+  "description": "Have you ever set out to build an app and built the framework instead? Adam Bobowski wanted an AI-powered grocery list. He started with HTMX. Then Datastar. Then he wrote Stario, a Python web framework for real-time hypermedia apps. Adam is a software engineer and co-creator of the puzzle game Quadulo. We dig into why he dropped dependency injection for plain closures. And why a Stario handler writes to the wire instead of returning a response. He also built Yard to deploy it all on one VM. Two years and five major versions later, the grocery list still isn’t built.",
+  "duration_seconds": 3808,
+  "guid": "d6eebc44-3745-460e-84e8-e78bf3faaa11",
+  "item_id": "talk-python-71e949875053",
+  "published_at": "2026-12-11T17:39:24Z",
+  "reason": null,
+  "source_id": "talk-python",
+  "source_name": "Talk Python To Me",
+  "status": "pending",
+  "title": "#572: Stario - Real-Time Hypermedia Apps in Python",
+  "transcript_url": "https://talkpython.fm/episodes/show/572/stario-real-time-hypermedia-apps-in-python.vtt",
+  "url": "https://talkpython.fm/episodes/show/572/stario-real-time-hypermedia-apps-in-python"
+}
