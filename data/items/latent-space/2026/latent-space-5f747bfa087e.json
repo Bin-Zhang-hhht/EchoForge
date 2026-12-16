@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3",
+  "description": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin ( https://x.com/Rosierosiiiie/status/2132277375010533646 ), a Har...",
+  "duration_seconds": 3395,
+  "guid": "01a27bac-5d03-711c-b979-513824f283c2",
+  "item_id": "latent-space-5f747bfa087e",
+  "published_at": "2026-12-15T21:51:03Z",
+  "reason": null,
+  "source_id": "latent-space",
+  "source_name": "Latent Space",
+  "status": "pending",
+  "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+  "transcript_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a27baf-b0f6-760a-a935-6bf594dc9777.vtt",
+  "url": "https://latent.space/p/harbor"
+}

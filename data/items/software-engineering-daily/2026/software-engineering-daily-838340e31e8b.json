@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://media.transistor.fm/aa7e8945/bff0c668.mp3",
+  "description": "Python is the most popular programming language in the world, which means each new release touches millions of developers and codebases. The latest release is version 3.15, and it brings big improvements across usability, performance, and modernization. Headlining the release are lazy imports, which defer loading a module until it’s first used to cut startup time. Two long-requested conveniences also graduate into the language itself: a built-in frozendict immutable dictionary and a proper sentinel type. Under the hood, 3.15 pushes further on performance and profiling, extends free-threading support, and even reverses course by rolling back the incremental garbage collector introduced in 3.14 after it caused problems in production. Łukasz Langa is a core developer of the Python interpreter and standard library, and he’s a software engineer on the Python Language team at Meta. He returns to the show with Sean Falconer to discuss what changed between 3.14 and 3.15, why the incremental ga",
+  "duration_seconds": 3109,
+  "guid": "https://softwareengineeringdaily.com/?post_type=podcast&p=10139",
+  "item_id": "software-engineering-daily-838340e31e8b",
+  "published_at": "2026-12-15T10:00:00Z",
+  "reason": null,
+  "source_id": "software-engineering-daily",
+  "source_name": "Software Engineering Daily",
+  "status": "pending",
+  "title": "Python 3.15 and the Future of the Language",
+  "transcript_url": null,
+  "url": "https://softwareengineeringdaily.com/podcasts/python-3-15-and-the-future-of-the-language/"
+}
