@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://traffic.libsyn.com/secure/seradio/751-hari-krishnan-intent-driven-development.mp3?dest-id=23379",
+  "description": "Hari Krishnan, author of \"Spec-Driven Development: Engineering with Intent\" and maintainer for OpenSpec, speaks with Host Brijesh Ammanath about intent-driven development. The discussion examines how intent-driven development differs from ad-hoc prompting. Hari explains the role of the intent harness, the various maturity models for spec-driven development, and the code fix paradigm shift required to make it a success. This episode also explores an approach to spec-driven development for Brownfield applications, as well as the evolution of the organizational structure and evolution of so-called dark software factories.",
+  "duration_seconds": 3338,
+  "guid": "3e010ede-9dde-4175-a20b-2b48d61a0148",
+  "item_id": "software-engineering-radio-25b5db62bc88",
+  "published_at": "2026-12-16T23:15:00Z",
+  "reason": null,
+  "source_id": "software-engineering-radio",
+  "source_name": "Software Engineering Radio",
+  "status": "pending",
+  "title": "SE Radio 751: Hari Krishnan on Intent-Driven Development",
+  "transcript_url": null,
+  "url": "https://se-radio.net/2026/12/se-radio-751-hari-krishnan-on-intent-driven-development/"
+}

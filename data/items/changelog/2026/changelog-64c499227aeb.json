@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/695/the-changelog-695.mp3",
+  "description": "It's fun to vibe code. It's not fun to vibe debug. This week I'm talking with Dan Robinson, founder of Detail and former CTO of Heap, about the part that comes after: the bugs. Detail grinds on your codebase every night and sends you fixes for the bugs you'll actually care about. We cover the three years of ideas that didn't land before an accidental bug finder became the product, why picking bugs is more like Netflix than Claude Code, running on open models and the cheapest compute on the planet, and why Dan says most of his ideas were stupid.",
+  "duration_seconds": 9007,
+  "guid": "changelog.com/1/2842",
+  "item_id": "changelog-64c499227aeb",
+  "published_at": "2026-12-15T21:00:00Z",
+  "reason": null,
+  "source_id": "changelog",
+  "source_name": "The Changelog",
+  "status": "pending",
+  "title": "Let Detail sweat the details (Interview)",
+  "transcript_url": null,
+  "url": "https://changelog.com/podcast/695"
+}
