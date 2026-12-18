@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2835b-59cc-7dc2-a1a2-5f6ea259a626/01a2835b-5bda-7f20-a395-11e0ba440259.mp3",
+  "description": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+  "duration_seconds": 4790,
+  "guid": "01a2835b-59cc-71fb-b937-bf1c3a7c9c7c",
+  "item_id": "latent-space-567dcab44972",
+  "published_at": "2026-12-17T14:07:52Z",
+  "reason": null,
+  "source_id": "latent-space",
+  "source_name": "Latent Space",
+  "status": "pending",
+  "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+  "transcript_url": "https://rss.beehiiv.com/podcasts/transcriptions/01a28361-39f7-7637-b2f4-a532cd18bd3a.vtt",
+  "url": "https://latent.space/p/langchain-agents"
+}

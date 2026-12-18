@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://media.transistor.fm/28d7c44b/7a20e98e.mp3",
+  "description": "Modern software rarely uses a single programming language. A real project might stitch together Rust, C++, Python, and more, and each language arrives with its own build tool that knows nothing about the others. Once a codebase grows large enough, getting all of those pieces to compile together quickly and reliably becomes a challenge. Buck2 is Meta’s open-source polyglot build system, and it pairs a fast core written in Rust with build rules written in Starlark, which is a deterministic dialect of Python. Its defining idea is a clean separation between that core engine, which handles the dependency graph, caching, and remote execution, and the language-specific rules that sit on top. That split is what lets the core maintain speed while new languages are added and composed together. Neil Mitchell is a programmer at Meta, where he develops Buck2. In this episode, Neil joins Kevin Ball to talk about Buck2’s core architecture of a Rust engine paired with Starlark rules, how it models bui",
+  "duration_seconds": 3189,
+  "guid": "https://softwareengineeringdaily.com/?post_type=podcast&p=10141",
+  "item_id": "software-engineering-daily-f0f6129b82e8",
+  "published_at": "2026-12-17T10:00:00Z",
+  "reason": null,
+  "source_id": "software-engineering-daily",
+  "source_name": "Software Engineering Daily",
+  "status": "pending",
+  "title": "Inside Meta’s Open-Source Build System",
+  "transcript_url": null,
+  "url": "https://softwareengineeringdaily.com/podcasts/inside-metas-open-source-build-system/"
+}

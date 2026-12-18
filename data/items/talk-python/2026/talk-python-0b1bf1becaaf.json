@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/573/polars-2.0-and-the-nanook-release.mp3?v=2",
+  "description": "What happens when your data is bigger than your RAM? With pandas, you crash. Or you rewrite everything for a different framework. Ritchie Vink is back on the show. He created Polars, and Polars 2.0 just flipped a big default. Every lazy query now runs on the streaming engine. It processes data in small batches that fit in the CPU cache. When memory runs low, it spills to disk and keeps going. You don’t change your code at all. Ritchie says casual users will see about 5x. On larger data, it is 10 to 25 times faster than the old in- memory engine.",
+  "duration_seconds": 3574,
+  "guid": "015a4791-39f1-40e7-9792-7bf1d522b290",
+  "item_id": "talk-python-0b1bf1becaaf",
+  "published_at": "2026-12-17T21:15:29Z",
+  "reason": null,
+  "source_id": "talk-python",
+  "source_name": "Talk Python To Me",
+  "status": "pending",
+  "title": "#573: Polars 2.0 and the Nanook Release",
+  "transcript_url": "https://talkpython.fm/episodes/show/573/polars-2.0-and-the-nanook-release.vtt",
+  "url": "https://talkpython.fm/episodes/show/573/polars-2.0-and-the-nanook-release"
+}
