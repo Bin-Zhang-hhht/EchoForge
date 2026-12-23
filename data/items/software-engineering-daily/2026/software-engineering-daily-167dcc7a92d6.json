@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://media.transistor.fm/01857584/c2045269.mp3",
+  "description": "For many companies adopting AI, the instinct is to treat it as a tooling problem, where it’s a matter of buying the right assistant and switching it on. However, in a large engineering organization, a view is emerging that the real challenge with AI is managing how people use it. Teams move through the AI shift at wildly different paces and keep colliding with questions no tool can answer, such as who owns the code an agent writes, how to keep AI from burying everyone in inflated documents, and whether the rising spend on tokens is actually worth it. Cathy Nunez is the Senior Director of Developer Productivity at Confluent, which is a data streaming company whose platform helps organizations move and process data in real time. In this episode, she joins Gregor Vand to discuss the phases of AI adoption, why the shift is really about redesigning how work gets done rather than just going faster, the “slop grenade” problem of AI-inflated documents, how to reason about token cost and ROI, a",
+  "duration_seconds": 3145,
+  "guid": "https://softwareengineeringdaily.com/?post_type=podcast&p=10179",
+  "item_id": "software-engineering-daily-167dcc7a92d6",
+  "published_at": "2026-12-22T10:00:00Z",
+  "reason": null,
+  "source_id": "software-engineering-daily",
+  "source_name": "Software Engineering Daily",
+  "status": "pending",
+  "title": "Leading Engineering Teams Through AI Adoption",
+  "transcript_url": null,
+  "url": "https://softwareengineeringdaily.com/podcasts/leading-engineering-teams-through-ai-adoption/"
+}

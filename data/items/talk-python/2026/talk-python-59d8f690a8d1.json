@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/talkpython.fm/episodes/download/574/ai-agents-python-vs.-black-hole-jets.mp3?v=2",
+  "description": "How long does it take to fit a physics model to a black hole jet? An hour, overnight? One run of the simulation takes about a second. But a proper Bayesian fit needs 100,000 of them. Narek Sahakyan is an astrophysicist and the director of ICRANet-Armenia. His team ran the heavy simulations just once. Then they trained neural networks on the results. Those networks now sit behind AstroGenesis, a Python multi-agent system for astrophysics research. You ask in plain English. It retrieves the data and runs the fit. The whole analysis finishes in under a minute.",
+  "duration_seconds": 3766,
+  "guid": "641ebdb8-424f-4229-b766-8f36d644a6ea",
+  "item_id": "talk-python-59d8f690a8d1",
+  "published_at": "2026-12-22T22:15:45Z",
+  "reason": null,
+  "source_id": "talk-python",
+  "source_name": "Talk Python To Me",
+  "status": "pending",
+  "title": "#574: AI Agents + Python vs. Black Hole Jets",
+  "transcript_url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets.vtt",
+  "url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets"
+}
