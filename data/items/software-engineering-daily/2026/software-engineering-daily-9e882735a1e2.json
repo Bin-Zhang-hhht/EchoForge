@@ -1,0 +1,15 @@
+{
+  "audio_url": "https://media.transistor.fm/6bdea236/75c086a1.mp3",
+  "description": "Creating physics systems in games is one of the oldest challenges in the medium. Games can lean toward hyper-realistic simulation, exaggerated and playful physics, or something in between. However, every approach must strike a balance between physical plausibility and maintaining a fun experience. Mars First Logistics is a physics-driven transport simulation game set on a future version of Mars. Players accept contracts to deliver strange and unwieldy cargo, then design and build custom rovers capable of hauling it across the planet’s rugged terrain. The game stands out for its carefully tuned physics system, where collapses, flips, and spectacular crashes are an expected and often hilarious part of the learning process. Ian MacLarty is the creator of Mars First Logistics at the indie studio Shape Shop in Melbourne, Australia. He joins the show with Joe Nash to talk about the making of Mars First Logistics and the art of designing physics-driven gameplay. Sponsorship inquiries: sponsor",
+  "duration_seconds": 3157,
+  "guid": "https://softwareengineeringdaily.com/?post_type=podcast&p=10186",
+  "item_id": "software-engineering-daily-9e882735a1e2",
+  "published_at": "2026-12-24T10:00:00Z",
+  "reason": null,
+  "source_id": "software-engineering-daily",
+  "source_name": "Software Engineering Daily",
+  "status": "pending",
+  "title": "Physics Systems in Games",
+  "transcript_url": null,
+  "url": "https://softwareengineeringdaily.com/podcasts/physics-systems-in-games/"
+}
